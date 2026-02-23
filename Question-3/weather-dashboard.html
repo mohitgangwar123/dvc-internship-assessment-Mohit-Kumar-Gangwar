@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherWise - Real-time Weather Dashboard</title>
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (optional but nice) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <h1>🌤️ WeatherWise</h1>
+            <p class="subtitle">Real-time weather for any city • 5-day forecast</p>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" 
+                       id="cityInput" 
+                       placeholder="Enter city name (e.g., Mumbai, London, Tokyo)" 
+                       aria-label="Enter city name">
+                <button id="searchBtn" aria-label="Search weather">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+            <div class="search-error" id="searchError">
+                <i class="fas fa-exclamation-circle"></i> Please enter a city name
+            </div>
+        </div>
+
+        <!-- API Key Message (will be hidden by JS once key is added) -->
+        <div class="api-message" id="apiMessage">
+            <i class="fas fa-key"></i>
+            <strong>Note:</strong> Please add your OpenWeatherMap API key in the script.js file (line 15).
+            <br>Get your free key from <a href="https://openweathermap.org/api" target="_blank">OpenWeatherMap.org</a>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Fetching weather data...</p>
+        </div>
+
+        <!-- Error Message -->
+        <div class="error" id="error">
+            <i class="fas fa-exclamation-triangle"></i>
+            <h3 id="errorTitle">Error</h3>
+            <p id="errorMessage">Something went wrong</p>
+        </div>
+
+        <!-- Current Weather Card -->
+        <div class="weather-card" id="weatherCard">
+            <div class="location">
+                <h2 id="cityName">--</h2>
+                <p class="date" id="currentDate">--</p>
+            </div>
+
+            <div class="weather-main">
+                <div class="weather-icon-temp">
+                    <div class="weather-icon" id="weatherIcon">☀️</div>
+                    <div class="temperature" id="temperature">--°C</div>
+                    <div class="feels-like" id="feelsLike">Feels like --°C</div>
+                </div>
+                <div class="weather-description">
+                    <div class="main-desc" id="mainDesc">--</div>
+                    <div class="sub-desc" id="subDesc">--</div>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div class="detail-label">Humidity</div>
+                    <div class="detail-value" id="humidity">--%</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-wind"></i>
+                    <div class="detail-label">Wind Speed</div>
+                    <div class="detail-value" id="windSpeed">-- km/h</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-compress-alt"></i>
+                    <div class="detail-label">Pressure</div>
+                    <div class="detail-value" id="pressure">-- hPa</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-eye"></i>
+                    <div class="detail-label">Visibility</div>
+                    <div class="detail-value" id="visibility">-- km</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5-Day Forecast Section -->
+        <div class="forecast" id="forecast">
+            <h3>📅 5-Day Forecast</h3>
+            <div class="forecast-grid" id="forecastGrid">
+                <!-- Forecast cards will be added by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>Data provided by <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a></p>
+        </footer>
+    </div>
+
+    <!-- JavaScript File Link -->
+    <script src="script.js"></script>
+</body>
+</html>
