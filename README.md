@@ -156,4 +156,4 @@ In this task, I developed a weather dashboard using the OpenWeatherMap API.
 
 I have tried to keep the code clean, readable, and properly structured. All the requirements mentioned in the assessment have been implemented to the best of my understanding.
 
-Thank you for reviewing my submission.
+Thank you for reviewing my submission.# dvc-internship-assessment-Mohit-Kumar-Gangwar
