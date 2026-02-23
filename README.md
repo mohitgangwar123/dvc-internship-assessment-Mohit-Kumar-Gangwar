@@ -5,9 +5,8 @@
 **Name:** Mohit Kumar  
 **Position Applied:** Web Development Intern  
 **Email:** mohitgangwar1942@gmail.com  
-**GitHub:** https://github.com/YOUR-USERNAME  
-**Linked-in** 
----
+**GitHub:** https://github.com/mohitgangwar123   
+**Linked-in** https://www.linkedin.com/in/mohit-kumar-b94435246/
 
 ## Project Structure
 
